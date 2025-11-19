@@ -75,16 +75,7 @@ Our ML-driven approach:
 
 ---
 
-## 📸 Screenshots
 
-### 🏠 Homepage
-![home page.png](https://github.com/lokeshkolapati/Fake_News_Detection/blob/main/home%20page.png)
-
-### 📌 Prediction Page
-![prediction page](https://github.com/lokeshkolapati/Fake_News_Detection/blob/main/prediction%20page.png)
-
-
----
 
 ## 📦 Installation & Usage
 
